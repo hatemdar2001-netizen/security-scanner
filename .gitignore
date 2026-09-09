@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+*.key
+*.pem
+
+# Local scan reports
+security_report_*.txt
+reports/
+
+# Python virtual environments
+venv/
+.venv/
